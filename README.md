@@ -1,13 +1,11 @@
 <h1 align="center">
 <img src="assets/tjibalogoT.png" alt="logo"> </h1>
-<p align="center">Sound engineer turned developer — I went from mixing tracks in Pro Tools  
-to writing code. These days I mostly build mods & tools for the Hypixel  
+<p align="center">Sound Engineer turned Developer — These days I mostly build mods & tools for the Hypixel  
 Skyblock ecosystem.</p>
 
 ###
 <div align="center">
     <img src="assets/protools.svg" height="48">
-    <img src="https://skillicons.dev/icons?i=idea" />
 </div>
 
 ###
